@@ -44,4 +44,4 @@ grpcurl -plaintext -proto university.proto \
 
 More examples are in [grpcurl-test.md](grpcurl-test.md) (Turkish). Add `-proto university.proto` to those commands as well.
 
-A REST design for the same domain is available in [OpenAPI-YAML](https://github.com/Ahmet-Onder-Onlu/OpenAPI-YAML).
+A REST design for the same domain is available in [library-openapi-spec](https://github.com/Ahmet-Onder-Onlu/library-openapi-spec).
